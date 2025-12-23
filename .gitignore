@@ -1,0 +1,13 @@
+.evn
+venv
+# Logs
+*.log
+
+# System files
+.DS_Store
+
+# Sensitive files
+.env
+# Virtual environment
+venv/
+env/
